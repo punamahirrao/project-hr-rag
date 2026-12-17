@@ -1,0 +1,50 @@
+# Sample HR Policies – TechNova Solutions AB
+
+## HR-001: Employee Attendance Policy
+Employees must work from 09:00 AM to 05:00 PM, Monday to Friday. They are expected to 
+complete 40 working hours per week and record their attendance using the company 
+attendance system. Late arrivals and unexpected absences must be reported to the 
+reporting manager.
+
+## HR-002: Leave Policy
+Employees are entitled to 25 days of annual leave per year. Leave requests should be 
+submitted at least 14 days in advance and require manager approval. Employees must inform
+their manager as soon as possible when taking sick leave.
+
+## HR-003: Work From Home Policy
+Employees can work remotely up to three days per week with manager approval. Remote 
+employees must be available during core working hours from 10:00 AM to 03:00 PM and 
+follow company security guidelines.
+
+## HR-004: Code of Conduct Policy
+Employees must maintain professional behaviour and treat colleagues respectfully. 
+Harassment, discrimination, bullying, and unauthorized sharing of confidential information
+ are prohibited. Employees must follow company ethical standards.
+
+## HR-005: Salary and Payroll Policy
+Employee salaries are paid on the 25th of every month. If employees identify salary 
+payment errors, they must contact the HR or Finance department. Salary reviews are conducted annually based on performance and company conditions.
+
+## HR-006: Recruitment Policy
+All job vacancies must be approved by the relevant department manager before recruitment 
+begins. Candidates are evaluated based on qualifications, professional experience, technical skills, and suitability for the position.
+
+## HR-007: Performance Review Policy
+Employee performance reviews are conducted twice a year. Managers evaluate employee 
+performance, provide feedback, identify improvement areas, and discuss career development opportunities.
+
+## HR-008: IT and Data Security Policy
+Employees must use strong passwords and multi-factor authentication for company accounts.
+Company information must not be shared with unauthorized individuals or stored on 
+unapproved personal devices. Security incidents must be reported to IT immediately.
+
+## HR-009: Training and Development Policy
+Each employee can request up to €1,000 per year for approved professional training. 
+Training requests must be approved by the department manager before registration or 
+payment.
+
+## HR-010: Resignation and Offboarding Policy
+Employees must submit their resignation in writing. The notice period depends on the 
+employment contract and applicable legislation. Employees must complete their handover 
+responsibilities and return company equipment before leaving.
+

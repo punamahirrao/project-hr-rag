@@ -1,2 +1,4 @@
 projectragenv
 .env
+
+data\faiss_index

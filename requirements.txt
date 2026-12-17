@@ -4,12 +4,15 @@ langchain
 langchain-core
 langchain-community
 
+# Compatible Windows builds verified with Application Control enabled.
+ormsgpack==1.12.2
+
 #LLM Providers
 langchain-groq
 langchain-text-splitters
 
 #vector stores
-faiss-cpu
+faiss-cpu==1.13.2
 
 #notebook
 jupyter
